@@ -13,6 +13,20 @@ npm run dev
 
 Abre la dirección local que muestra Vite en la terminal, normalmente `http://localhost:5173`.
 
+## Publicar en GitHub Pages
+
+El repositorio publica automáticamente la aplicación al hacer push a `main`. El sitio estará disponible en [https://sbotero120.github.io/CalculusZero/](https://sbotero120.github.io/CalculusZero/). El flujo de GitHub Actions construye `dist/` y lo publica; la primera vez habilita Pages para el repositorio.
+
+Para publicar cambios:
+
+```powershell
+git add .
+git commit -m "Describe tus cambios"
+git push origin main
+```
+
+Puedes revisar el progreso en la pestaña **Actions** del repositorio. Si GitHub no permite habilitar Pages automáticamente, entra en **Settings → Pages** y selecciona **GitHub Actions** como origen; después vuelve a ejecutar el flujo.
+
 ## Contenido y hábitos
 
 - Cada sesión propone 40 minutos de teoría, 50 de práctica y 30 de corrección/reflexión.
